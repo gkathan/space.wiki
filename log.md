@@ -1205,7 +1205,111 @@ v1 api stuff
 ** https://<host>/VersionOne/rest-1.v1/Data/Task?sel=Name,Actuals.Value.@Sum
 
 
+
+20150209
+=========
+ migrate from underscore.js to lodash.js
+----------------------------------------
+* https://lodash.com/
+
+
+
+Grunt stuff
+-----------------
+** https://github.com/kyrstenkelly/grunt-timestamp-release
+** [STORY] migrate from Ant to GRUNT
+
+
+** grunt zip = https://github.com/twolfson/grunt-zip
+npm install grunt-zip --save-dev
+** grunt scp = https://github.com/spmjs/grunt-scp
+npm install grunt-scp --save-dev
+** grunt ssh = https://github.com/chuckmo/grunt-ssh
+npm install grunt-ssh --save-dev
+** grunt exec = https://github.com/jharding/grunt-exec
+npm install grunt-exec --save-dev
+
+
+
+
+
+task DEPLOY
+
+(1) init - create timestamp
+(2) zip deployment package + rename with timestamp
+(3) copy package to archive 
+(4) deploy
+(4.1) scp file="${TARGET}" todir="gkathan@cloud.ea.bwinparty.corp:/home/gkathan/" password="bwin123" port="22" trust="true"
+(4.2) sshexec host="cloud.ea.bwinparty.corp" username="gkathan" password="bwin123" command="./deployv2.sh" trust="true" port="22"
+
+
+alpaca experiments
+--------------------
+in test.html
+* bower install --save alpaca 
+** downloads lots of dependent components
+** important to use v1 of datetimepicker
+* custom layouts: http://www.alpacajs.org/docs/api/layouts.html
+
+phantomjs - capture multiple sites
+----------------------------------
+* http://www.snip2code.com/Snippet/95287/Capture-screenshots-%28png%29-from-multiple-
+* [ok] works C:\Users\cactus\Dropbox\_work\d3\kanban\js\phantomjs\capture_boards.js
+
+* capture_labels.js
+** based on label list from product matrix portfolio
+
+
+v1 api ouath2
+-------------
+http://community.versionone.com/Developers/Developer-Library/Documentation/API_Authentication/Oauth_2.0_Authentication/Using_OAuth_2.0
+
+http://v1.bwinparty.corp/V1-Production/oauth.v1/auth?response_type=code&client_id=client_fo8d2rsj&%20scope=apiv1%20query-api-1.0&redirect_uri=http://localhost:3000/
+
+=> returns a code
+=> code is valid 1 minutes
+
+code needs to be sent to 
+http://v1.bwinparty.corp/V1-Production/oauth.v1/token
+
+?code=68ZP%21IAAAAEDMrHJUYFC4803T89ats6p_pNdxc4PNvGan8A54Oqwp8QAAAAGT7OoEzzgHcEVv61UszI4hQEJnIGeMWg8Nhlu-qgoLPZfadBNL3MdhXqvX9WsVCBlec_KDmxAtq9a2xun3HVR7DmGVifokOdqhBeUoC0o3hT8I26OIz4B-UxoovQV2a-pAiFVrTqAgZbq7qcCfSLys0tq99UjY2cPzL6APUnCHm-azlFQNouwtMMSEopZTVTWMvH7uM3kRX4npZWbWs-nF261wRkwqnlJbYmYdd7quyIN4wljN4md3sl80PTgTbFpaBaq3nHx2PO5GvW6xoTyGj0e3cxjswcEWv1c7XvyBxdD1n5yq7fGPDio24LWvhxE
+
+
+v1 epic attachements
+---------------------
+* looks like they are stored under 
+** http://v1.bwinparty.corp/V1-Production/attachment.img/<oid>/
+
+
+v1 api stuff
+--------------
+* API sum ups
+** http://stackoverflow.com/questions/16092833/how-do-i-obtain-the-versionones-done-hours-through-its-restful-api/16093799#16093799
+** https://<host>/VersionOne/rest-1.v1/Data/Task?sel=Name,Actuals.Value.@Sum
+
+
 20150210
 =========
 * created new github repository https://github.com/gkathan/strategy2tactics
 * inital add and push 
+
+writing my first own express middleware
+---------------------------------------
+* https://blog.safaribooksonline.com/2014/03/10/express-js-middleware-demystified/
+* https://scotch.io/quick-tips/route-middleware-to-check-if-a-user-is-authenticated-in-node-js
+* adding config object to all responses
+* [OK] first middleware in services/middleware/addconfig.js
+> var addconfig = require('./services/middleware/addconfig.js');
+> app.use(addconfig());
+
+
+
+[TODO]
+bpty mailrelay does not work 
+* CERT UNTRUSTED ??
+
+
+
+howto build robust nodejs apps
+-------------------------------
+* http://strongloop.com/strongblog/robust-node-applications-error-handling/
