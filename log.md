@@ -1313,3 +1313,117 @@ bpty mailrelay does not work
 howto build robust nodejs apps
 -------------------------------
 * http://strongloop.com/strongblog/robust-node-applications-error-handling/
+
+
+git tag tag 2.0.0
+
+clean install
+-------------
+* install git
+* install nodeJS
+* install mongodb
+** what else to prepare
+* npm install -g bower
+* npm install -g grunt
+* npm install -g grunt-cli
+
+
+checkout s2t from git
+--------------------
+=> fixed some missing dependcies and files
+=> now [OK]
+
+* git clone https://github.com/gkathan/strategy2tactics
+* cd strategy2tacics
+* npm install 
+* bower install (2 resolves: latest bootstrap + old other)
+
+ 1) eonasdan-bootstrap-datetimepicker#3.1.3
+ 
+ 3) bootstrap#~3.3.2 which resolved to 3.3.2 and is required by kanban
+ 
+ * npm start
+ 
+ 
+  
+  
+20150211
+==========
+* detached from dropbox
+* deleted dropbox dev folder "kanbanexpress"
+
+
+material design
+-----------------
+http://fezvrasta.github.io/bootstrap-material-design/bootstrap-elements.html
+
+* bower install bootstrap-material-design
+
+
+
+
+
+phantomJS nodeJS integration
+-----------------------------
+https://github.com/sgentle/phantomjs-node
+
+=> experiment in routes/users.js
+=> not working yet
+
+
+remote killing and starting express nodeJS app
+---------------------------------------------
+thänx to <a href="https://github.com/zyclonite">lukas </a>
+
+
+#Find the Process ID for www running instance
+echo "....trying to kill running s2t instance"
+PID=`ps -eaf | grep 'node ./bin/www' | grep -v grep | awk '{print $2}'`
+if [[ "" !=  "$PID" ]]; then
+  echo "killing $PID"
+  kill -9 $PID
+fi
+
+cd s2t
+. ~/.bash_profile
+nohup npm start > /dev/null 2>&1 &
+
+
+
+
+
+20150212
+========
+* bootstrap orgcharts
+http://www.capricasoftware.co.uk/legacy/projects/jquery-orgchart/index.html
+https://github.com/bigeyex/jquery.orgChart
+http://www.jugnoon.com/products/php/jtree/
+
+V1Service
+-----------
+* encapsulated services around V1Epics
+
+
+
+learning to writer proper async functions
+------------------------------------------
+
+function doSomething (inputParam,callback) {
+	// do stuff
+	callAnother asyncFunction(function(err , docs){
+			// do more stuff		
+			callback(returnObject);
+			// important to return after callback as control flow would continue
+			return;
+	);
+	}
+	// do stuff
+	return;
+}
+
+call it:
+
+doSomething("my param",function(returnObject){
+	// do something with my returnObject
+});
+
