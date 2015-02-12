@@ -12,8 +12,6 @@ V1Service
 -----------
 * encapsulated services around V1Epics
 
-
-
 learning to writer proper async functions
 ------------------------------------------
   ````js
@@ -37,7 +35,17 @@ doSomething("my param",function(returnObject){
 });
   ````
  
-  
+portfoliogateview health snaphoting
+----------------------------------
+[DONE] :-) 
+* stores on import snapshots of Health and HealthComment
+* to track health changes over time 
+
+
+material design colors
+----------------------
+http://www.materialui.co/colors
+    
   
 20150211
 ==========
