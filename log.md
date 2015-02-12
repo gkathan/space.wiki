@@ -1427,3 +1427,7 @@ doSomething("my param",function(returnObject){
 	// do something with my returnObject
 });
 
+
+  ````python
+print 'bar'
+  ````
