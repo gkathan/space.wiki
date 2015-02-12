@@ -1332,12 +1332,12 @@ checkout s2t from git
 --------------------
 => fixed some missing dependcies and files
 => now [OK]
-
-* git clone https://github.com/gkathan/strategy2tactics
-* cd strategy2tacics
-* npm install 
-* bower install (2 resolves: latest bootstrap + old other)
-
+````console
+git clone https://github.com/gkathan/strategy2tactics
+cd strategy2tacics
+npm install 
+bower install (2 resolves: latest bootstrap + old other)
+````
  1) eonasdan-bootstrap-datetimepicker#3.1.3
  
  3) bootstrap#~3.3.2 which resolved to 3.3.2 and is required by kanban
@@ -1357,8 +1357,9 @@ material design
 -----------------
 http://fezvrasta.github.io/bootstrap-material-design/bootstrap-elements.html
 
-* bower install bootstrap-material-design
-
+````console
+bower install bootstrap-material-design
+````
 
 
 
@@ -1376,7 +1377,7 @@ remote killing and starting express nodeJS app
 thänx to <a href="https://github.com/zyclonite">lukas </a>
 
 bash shell script
-  ````
+  ````bash
 #Find the Process ID for www running instance
 echo "....trying to kill running s2t instance"
 PID=`ps -eaf | grep 'node ./bin/www' | grep -v grep | awk '{print $2}'`
