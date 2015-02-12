@@ -1407,7 +1407,7 @@ V1Service
 
 learning to writer proper async functions
 ------------------------------------------
-``
+  ````
     function doSomething (inputParam,callback) {
 	// do stuff
 	callAnother asyncFunction(function(err , docs){
@@ -1420,14 +1420,11 @@ learning to writer proper async functions
 	// do stuff
 	return;
 }
-
+  ````
 call it:
-
+  ````
 doSomething("my param",function(returnObject){
 	// do something with my returnObject
 });
-
-
-  ````python
-print 'bar'
   ````
+ 
