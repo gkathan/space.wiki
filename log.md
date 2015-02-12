@@ -1407,7 +1407,7 @@ V1Service
 
 learning to writer proper async functions
 ------------------------------------------
-  ````
+  ````js
     function doSomething (inputParam,callback) {
 	// do stuff
 	callAnother asyncFunction(function(err , docs){
@@ -1422,7 +1422,7 @@ learning to writer proper async functions
 }
   ````
 call it:
-  ````
+  ````js
 doSomething("my param",function(returnObject){
 	// do something with my returnObject
 });
