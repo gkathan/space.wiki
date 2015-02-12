@@ -1375,7 +1375,8 @@ remote killing and starting express nodeJS app
 ---------------------------------------------
 thänx to <a href="https://github.com/zyclonite">lukas </a>
 
-
+bash shell script
+  ````
 #Find the Process ID for www running instance
 echo "....trying to kill running s2t instance"
 PID=`ps -eaf | grep 'node ./bin/www' | grep -v grep | awk '{print $2}'`
@@ -1388,7 +1389,7 @@ cd s2t
 . ~/.bash_profile
 nohup npm start > /dev/null 2>&1 &
 
-
+  ````
 
 
 
