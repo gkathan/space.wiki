@@ -1407,7 +1407,8 @@ V1Service
 
 learning to writer proper async functions
 ------------------------------------------
-``function doSomething (inputParam,callback) {
+``
+    function doSomething (inputParam,callback) {
 	// do stuff
 	callAnother asyncFunction(function(err , docs){
 			// do more stuff		
