@@ -184,8 +184,8 @@ task DEPLOY
 (2) zip deployment package + rename with timestamp
 (3) copy package to archive 
 (4) deploy
-(4.1) scp file="${TARGET}" todir="gkathan@cloud.ea.bwinparty.corp:/home/gkathan/" password="bwin123" port="22" trust="true"
-(4.2) sshexec host="cloud.ea.bwinparty.corp" username="gkathan" password="bwin123" command="./deployv2.sh" trust="true" port="22"
+(4.1) scp file="${TARGET}" todir="gkathan@cloud.ea.bwinparty.corp:/home/gkathan/" password="********" port="22" trust="true"
+(4.2) sshexec host="cloud.ea.bwinparty.corp" username="*****" password="*******" command="./deployv2.sh" trust="true" port="22"
 
 
 alpaca experiments
@@ -777,7 +777,7 @@ package and deploy app
 
 => free versionone for a single project :-)
 https://www53.v1host.com/kathanat
-* uid: cactus
+* uid: *****
 * pwd: ***********
 
 
